@@ -1,5 +1,33 @@
 [
  {
+  "id": "372cc0966f6bcf72",
+  "title": "Marketing Campaign Manager",
+  "company": "PTR Global",
+  "location": "New York, NY",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/1591817707171602769?p=1&pos=1&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=56&brelb=110&scr=529.93536&bscr=529.93536&aq=-9091709251386821554&elckey=-4717427693449052562",
+  "posted": "2026-11-27",
+  "salary": "110-119 LPA",
+  "match": 55,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-11-29"
+ },
+ {
   "id": "ab1212e27d96d8f1",
   "title": "Client Service Team Lead (Hybrid)",
   "company": "nardac",
