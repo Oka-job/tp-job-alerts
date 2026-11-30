@@ -1,5 +1,83 @@
 [
  {
+  "id": "420277a150788dc0",
+  "title": "Digital Campaign Manager",
+  "company": "Townsquare Ignite",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-397592155046914145?p=1&pos=20&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=300&brelb=15&scr=402.14874&bscr=402.14874&aq=-6013343652213995349&elckey=-7391084766463284476",
+  "posted": "2026-11-18",
+  "salary": "46-57 LPA",
+  "match": 59,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-11-30"
+ },
+ {
+  "id": "703a75c28971f09b",
+  "title": "Channel Account Manager",
+  "company": "WatchGuard Technologies",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/8917959847407294716?p=1&pos=20&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=108&brelb=10&scr=404.0507&bscr=404.0507&aq=-4819668848510741471&elckey=1059620080169189464",
+  "posted": "2026-11-26",
+  "salary": "No salary mentioned",
+  "match": 54,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-11-30"
+ },
+ {
+  "id": "c17d3d4c7f6af9df",
+  "title": "Marketing Campaigns Manager",
+  "company": "Orca Security",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/6862128537473701364?p=1&pos=19&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=300&brelb=15&scr=409.36517&bscr=409.36517&aq=-6013343652213995349&elckey=-7391084766463284476",
+  "posted": "2026-11-18",
+  "salary": "110-128 LPA",
+  "match": 31,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   },
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-11-30"
+ },
+ {
   "id": "372cc0966f6bcf72",
   "title": "Marketing Campaign Manager",
   "company": "PTR Global",
