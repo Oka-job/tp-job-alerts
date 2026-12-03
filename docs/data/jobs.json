@@ -1,5 +1,219 @@
 [
  {
+  "id": "0b23ca2329331184",
+  "title": "PR Account Executive, B2B Tech",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/00f17784-9571-44e4-8cbe-094299fa5dbf",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 94,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "390be8ae62a1ed60",
+  "title": "Analyst- Lowe's Retail Media Business Operations",
+  "company": "Lowe's Companies, Inc.",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/576236000354528767?p=1&pos=14&rgn=55126&cid=22697&ckey=retail+media+remote&jobAge=48&brelb=15&scr=1548.69&bscr=1548.69&aq=-5262458473406442213&elckey=-8330271315322213981",
+  "posted": "2026-12-01",
+  "salary": "54-91 LPA",
+  "match": 74,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "4f4fefd009316e52",
+  "title": "Digital Marketing Specialist",
+  "company": "Veta Virtual",
+  "location": "Anywhere in the World",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 71,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "WeWorkRemotely",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "790b6d9e899af5ec",
+  "title": "Integrated Campaign Manager",
+  "company": "Virtual Vocations Inc",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-1503719899337660095?p=1&pos=2&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=48&brelb=10&scr=503.5782&bscr=503.5782&aq=-2405955061553092960&elckey=-3159137826183504830",
+  "posted": "2026-12-01",
+  "salary": "No salary mentioned",
+  "match": 66,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "110b7ebc441c7a26",
+  "title": "Marketing Campaign Manager",
+  "company": "Pinnacle Technical Resources",
+  "location": "New York, NY",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-1012901070638787642?p=1&pos=9&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=22&brelb=10&scr=473.58292&bscr=473.58292&aq=-2405955061553092960&elckey=-3159137826183504830",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 60,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "5165e03a8dbc4774",
+  "title": "Channel Account Manager, Canada",
+  "company": "Keeper Security",
+  "location": "Anywhere in the World",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://weworkremotely.com/remote-jobs/keeper-security-channel-account-manager-canada",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 54,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "WeWorkRemotely",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "0e3c273b342e501b",
+  "title": "Customer Success Account Manager - Basic",
+  "company": "Samsara",
+  "location": "Anywhere in the World",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic",
+  "posted": "2026-12-02",
+  "salary": "64-97 LPA",
+  "match": 51,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [
+    "accessibleinterviewing@samsara.com"
+   ],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "WeWorkRemotely",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "76e8667a4d99c5bf",
+  "title": "eCommerce Accounting Manager — Remote Client Lead",
+  "company": "Nimbl",
+  "location": "New York, NY",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-3223634990423879552?p=1&pos=6&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=38&brelb=100&scr=865.3268&bscr=865.3268&aq=1459495624015646614&elckey=5291567020448969110",
+  "posted": "2026-12-01",
+  "salary": "No salary mentioned",
+  "match": 40,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-03"
+ },
+ {
+  "id": "a35326f9fdfbe2bd",
+  "title": "Enterprise Account Executive, Industries - BFSI",
+  "company": "Anthropic",
+  "location": "India",
+  "mode": "hybrid",
+  "eligibility": "yes",
+  "url": "https://jooble.org/desc/-4241485606874884539?ckey=account+manager+hybrid+Mumbai&rgn=55126&pos=1&groupId=15382&elckey=8667674132118043973&p=1&aq=-5724685405180634122&cid=22697&jobAge=20&brelb=100&bscr=102.59012&scr=102.59012",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 40,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-03"
+ },
+ {
   "id": "4ed06920e24a3e3f",
   "title": "Project Coordinator",
   "company": "Anovia",
