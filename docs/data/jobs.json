@@ -1,5 +1,232 @@
 [
  {
+  "id": "56b5f8d6cc842bc2",
+  "title": "PR Account Executive, Consumer",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/0bf38f0f-c5c1-425f-967f-8e90ed2c1cb6",
+  "posted": "2026-12-03",
+  "salary": "No salary mentioned",
+  "match": 94,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "0fb863f48fd19b55",
+  "title": "PR Account Executive, Health",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/e426acf6-8db8-4852-8677-c2675909103d",
+  "posted": "2026-12-03",
+  "salary": "No salary mentioned",
+  "match": 86,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "fff10868145c053b",
+  "title": "Remote Integrated Marketing Campaign Manager",
+  "company": "Akraya Inc.",
+  "location": "New York, NY",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-8376697739250199207?p=1&pos=20&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=72&brelb=100&scr=465.11157&bscr=465.11157&aq=2321076894217839971&elckey=9144203067753586003",
+  "posted": "2026-12-01",
+  "salary": "No salary mentioned",
+  "match": 64,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "7e3aba6d7d059f56",
+  "title": "Campaign Manager, Sports & Entertainment (US EST)",
+  "company": "Kyra",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/4599157147962599450?p=1&pos=13&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=48&brelb=15&scr=475.00128&bscr=475.00128&aq=2321076894217839971&elckey=9144203067753586003",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 60,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "484078e68fca9077",
+  "title": "Project Manager - India",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/b35c0a25-6f21-44ff-834f-32df632f4068",
+  "posted": "2026-12-03",
+  "salary": "No salary mentioned",
+  "match": 45,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "04191c0ec87058d9",
+  "title": "Remote Campaign Finance Compliance Manager",
+  "company": "Katz Compliance",
+  "location": "New York, NY",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-5119475191083878362?p=1&pos=18&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=120&brelb=100&scr=466.22055&bscr=466.22055&aq=2321076894217839971&elckey=9144203067753586003",
+  "posted": "2026-11-29",
+  "salary": "No salary mentioned",
+  "match": 44,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "81b062c7357c62f6",
+  "title": "Finance Transformation Project Manager, Order to Cash",
+  "company": "Dropbox",
+  "location": "Anywhere in the World",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-order-to-cash",
+  "posted": "2026-12-04",
+  "salary": "103-139 LPA",
+  "match": 43,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "WeWorkRemotely",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "762429130dbcfb96",
+  "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+  "company": "Dropbox",
+  "location": "Anywhere in the World",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit-1",
+  "posted": "2026-12-03",
+  "salary": "127-171 LPA",
+  "match": 43,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "WeWorkRemotely",
+  "sent_on": "2026-12-04"
+ },
+ {
+  "id": "16ac5d7b44b94cc5",
+  "title": "Work From Home - Remote Client Liaison",
+  "company": "AOGarcia",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/5329100070658552015?p=1&pos=20&rgn=55126&cid=22697&ckey=communications+remote&jobAge=48&brelb=10&scr=478.08435&bscr=478.08435&aq=-350910951359163016&elckey=-4155118465119019566",
+  "posted": "2026-12-02",
+  "salary": "No salary mentioned",
+  "match": 40,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-04"
+ },
+ {
   "id": "0b23ca2329331184",
   "title": "PR Account Executive, B2B Tech",
   "company": "Jobgether",
