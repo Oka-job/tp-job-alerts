@@ -1,5 +1,93 @@
 [
  {
+  "id": "b36bee6240dd748f",
+  "title": "Senior Product Manager, Ecommerce Platform",
+  "company": "Macmillan",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-3315862123505198803?p=1&pos=12&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=57&brelb=15&scr=512.0415&bscr=512.0415&aq=-3750457893844428875&elckey=-7473213152821810475",
+  "posted": "2026-12-03",
+  "salary": "128-158 LPA",
+  "match": 41,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-05"
+ },
+ {
+  "id": "10f2b782bcb174e4",
+  "title": "Head of Communications - Remote",
+  "company": "University Health",
+  "location": "San Antonio, TX",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-7645078387559037570?p=1&pos=20&rgn=55126&cid=22697&ckey=communications+remote&jobAge=39&brelb=10&scr=470.44296&bscr=470.44296&aq=-1639416281520439171&elckey=7670248615092213248",
+  "posted": "2026-12-03",
+  "salary": "No salary mentioned",
+  "match": 32,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-05"
+ },
+ {
+  "id": "e4f834ab8172f130",
+  "title": "Senior Self-Serve Campaigns Manager",
+  "company": "1Password",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-2879598715458828384?p=1&pos=13&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=33&brelb=15&scr=500.55588&bscr=500.55588&aq=6996715935053480319&elckey=2522826074255267201",
+  "posted": "2026-12-04",
+  "salary": "106-142 LPA",
+  "match": 27,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   },
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-05"
+ },
+ {
   "id": "56b5f8d6cc842bc2",
   "title": "PR Account Executive, Consumer",
   "company": "Jobgether",
