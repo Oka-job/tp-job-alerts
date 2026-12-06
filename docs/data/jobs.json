@@ -1,5 +1,153 @@
 [
  {
+  "id": "dd192fa2fd44b5f2",
+  "title": "Senior Manager, Retail Media Partnerships (Remote)",
+  "company": "Capital One Group",
+  "location": "Richmond, VA",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-2098220247126449870?p=1&pos=5&rgn=55126&cid=22697&ckey=retail+media+remote&jobAge=8&brelb=10&scr=1964.7682&bscr=1964.7682&aq=7277466800571281399&elckey=4711295096143687331",
+  "posted": "2026-12-06",
+  "salary": "No salary mentioned",
+  "match": 72,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-06"
+ },
+ {
+  "id": "498c71bdfb2b5adc",
+  "title": "Fixed-term Localization Project Manager",
+  "company": "Keywords Studios Plc",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/fixed-term-localization-project-manager?utm_source=api",
+  "posted": "2026-12-06",
+  "salary": "No salary mentioned",
+  "match": 48,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Himalayas",
+  "sent_on": "2026-12-06"
+ },
+ {
+  "id": "6859a6efe530fd61",
+  "title": "Senior Strategic Account Manager (eCommerce)",
+  "company": "Waring",
+  "location": "Connecticut",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-1506980300827936927?p=1&pos=2&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=8&brelb=10&scr=1103.8767&bscr=1103.8767&aq=-4418333987026379075&elckey=-113610641794681194",
+  "posted": "2026-12-06",
+  "salary": "141-154 LPA",
+  "match": 41,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-06"
+ },
+ {
+  "id": "30a0a258fa0d7b24",
+  "title": "Integrated Campaigns Manager",
+  "company": "Jobgether",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/3442353074842994038?p=1&pos=20&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=80&brelb=15&scr=490.74753&bscr=490.74753&aq=-7725662606531556638&elckey=-8564315488427155134",
+  "posted": "2026-12-03",
+  "salary": "88-101 LPA",
+  "match": 41,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-06"
+ },
+ {
+  "id": "2cf45b0079ae75dd",
+  "title": "Senior ICT Account Manager (Remote/NC)",
+  "company": "TE Connectivity Corporation",
+  "location": "Greensboro, NC",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/7392575974139019635?p=1&pos=14&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=8&brelb=10&scr=544.3942&bscr=544.3942&aq=-4418333987026379075&elckey=-113610641794681194",
+  "posted": "2026-12-06",
+  "salary": "No salary mentioned",
+  "match": 40,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-06"
+ },
+ {
+  "id": "5ae4506629739707",
+  "title": "Senior ICT Account Manager - Remote Midwest",
+  "company": "TE Connectivity",
+  "location": "Moline, IL",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/409703179284242798?p=1&pos=15&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=8&brelb=10&scr=533.7108&bscr=533.7108&aq=-4418333987026379075&elckey=-113610641794681194",
+  "posted": "2026-12-06",
+  "salary": "No salary mentioned",
+  "match": 40,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-06"
+ },
+ {
   "id": "b36bee6240dd748f",
   "title": "Senior Product Manager, Ecommerce Platform",
   "company": "Macmillan",
