@@ -1,5 +1,58 @@
 [
  {
+  "id": "f035b0863bf913e5",
+  "title": "Sr. Manager of eCommerce, Amazon",
+  "company": "OLIPOP PBC",
+  "location": "Anywhere",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobgether.com/offer/6ad9838aa8fae18ba2dd679e-sr.-manager-of-ecommerce-amazon?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+  "posted": null,
+  "salary": "119-136 LPA",
+  "match": 42,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   }
+  ],
+  "contact": {
+   "emails": [
+    "recruiting@drinkolipop.com"
+   ],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Google Jobs",
+  "sent_on": "2026-12-14"
+ },
+ {
+  "id": "3f168f5bdac5c189",
+  "title": "Senior Account Manager - Flexible and Hybrid Working",
+  "company": "Orange",
+  "location": "Navi Mumbai, Maharashtra",
+  "mode": "hybrid",
+  "eligibility": "yes",
+  "url": "https://in.jooble.org/rjdp/1751693513915851598?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+  "posted": "2026-12-10",
+  "salary": "No salary mentioned",
+  "match": 38,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Google Jobs",
+  "sent_on": "2026-12-14"
+ },
+ {
   "id": "d8b6f8d0d2b20e34",
   "title": "Commercial Lines Account Manager",
   "company": "APR",
