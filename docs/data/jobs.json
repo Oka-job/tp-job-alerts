@@ -1,5 +1,157 @@
 [
  {
+  "id": "a6790d89967e6292",
+  "title": "Shopify Product Listing and E-commerce Virtual Assistant",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/8864da74-af74-4b2a-bbcf-b8cf196a2eae",
+  "posted": "2026-12-15",
+  "salary": "No salary mentioned",
+  "match": 68,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-16"
+ },
+ {
+  "id": "ccd4a6763bf7a02f",
+  "title": "Project Manager, Real-World Data (RWD)",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/5cf63d7b-0c66-4c54-a9b5-97f050e8d56d",
+  "posted": "2026-12-15",
+  "salary": "26-44 LPA",
+  "match": 57,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-16"
+ },
+ {
+  "id": "6a80747f1e7b775d",
+  "title": "Fixed-term Localization Project Manager",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/86599fc8-ae75-471f-8929-c29b2152476d",
+  "posted": "2026-12-15",
+  "salary": "No salary mentioned",
+  "match": 48,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-16"
+ },
+ {
+  "id": "5d7c9069a1ae616f",
+  "title": "Performance Media Manager",
+  "company": "W.C. Bradley Co.",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-5577346418950793133?p=1&pos=6&rgn=55126&cid=22697&ckey=retail+media+remote&jobAge=67&brelb=10&scr=1861.5247&bscr=1861.5247&aq=4898072588469202116&elckey=-8883362035641880672",
+  "posted": "2026-12-13",
+  "salary": "No salary mentioned",
+  "match": 44,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-16"
+ },
+ {
+  "id": "5cc50bb0d100a890",
+  "title": "Senior Manager - Revenue Operations Lowe's Media Network",
+  "company": "Lowe's",
+  "location": "Mooresville, NC",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/desc/-4907395122752518993?ckey=retail+media+remote&rgn=55126&pos=20&groupId=-2914508&elckey=-8883362035641880672&p=1&aq=4898072588469202116&cid=22697&jobAge=67&brelb=10&bscr=1691.8877&scr=1691.8877",
+  "posted": "2026-12-13",
+  "salary": "102-171 LPA",
+  "match": 39,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "warn",
+    "text": "pay looks too high for the experience asked"
+   },
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-16"
+ },
+ {
+  "id": "193e7cbc7cec099b",
+  "title": "Senior Pr Account Executive Hybrid Working Mumbai",
+  "company": "communicateindia",
+  "location": "Mumbai, Maharashtra",
+  "mode": "hybrid",
+  "eligibility": "yes",
+  "url": "https://www.kitjob.in/job/360174692/senior-pr-account-executive-hybrid-working-mumbai?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+  "posted": "2026-12-11",
+  "salary": "No salary mentioned",
+  "match": 77,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Google Jobs",
+  "sent_on": "2026-12-16"
+ },
+ {
   "id": "4fb84986c0ce5b1f",
   "title": "Commerce Media Strategist, Retail Media Networks DSP",
   "company": "PulseRoles",
