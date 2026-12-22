@@ -1,5 +1,102 @@
 [
  {
+  "id": "32e34b453ceca5a6",
+  "title": "Senior Texas Campaign Manager",
+  "company": "Great Minds (DC)",
+  "location": "Austin, TX",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/3599572351880077053?p=1&pos=8&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=55&brelb=10&scr=543.6886&bscr=543.6886&aq=6000785175023878614&elckey=-1079181346929405753",
+  "posted": "2026-12-20",
+  "salary": "71-81 LPA",
+  "match": 55,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-22"
+ },
+ {
+  "id": "4b22a164587cb160",
+  "title": "Global Services Account Manager (Remote)",
+  "company": "Hitachi",
+  "location": "Austin, TX",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/desc/-7621622364895354089?ckey=account+manager+ecommerce+remote&rgn=55126&pos=18&groupId=1119146115&elckey=7371523499703068187&p=1&aq=4718680970200917489&cid=22697&jobAge=31&brelb=10&bscr=497.6685&scr=497.6685",
+  "posted": "2026-12-21",
+  "salary": "89-123 LPA",
+  "match": 51,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-22"
+ },
+ {
+  "id": "98a339a0256898a2",
+  "title": "Territory Account Manager",
+  "company": "Ground Water Treatment",
+  "location": "Millbury, MA",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-2154850087402918860?p=1&pos=10&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=31&brelb=10&scr=543.8767&bscr=543.8767&aq=4718680970200917489&elckey=7371523499703068187",
+  "posted": "2026-12-21",
+  "salary": "70-88 LPA",
+  "match": 51,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-22"
+ },
+ {
+  "id": "eb295a4696ae40e7",
+  "title": "Fully Remote - Client Needs Navigator",
+  "company": "AO Garcia Agency",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-1309117908189006767?p=1&pos=20&rgn=55126&cid=22697&ckey=communications+remote&jobAge=31&brelb=10&scr=443.89453&bscr=443.89453&aq=-1537472163797623843&elckey=4068241193907540294",
+  "posted": "2026-12-21",
+  "salary": "No salary mentioned",
+  "match": 46,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-22"
+ },
+ {
   "id": "4ae134de68b189a1",
   "title": "Global Retail Media Manager",
   "company": "Goodway Group",
