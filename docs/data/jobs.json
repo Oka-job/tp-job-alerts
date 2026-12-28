@@ -1,5 +1,61 @@
 [
  {
+  "id": "45c856ee29a11e33",
+  "title": "Operations & Delivery Manager",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/c1f546a4-1c8e-43c8-b9d7-7f07ffcadf3d",
+  "posted": "2026-12-28",
+  "salary": "No salary mentioned",
+  "match": 61,
+  "section": "unlisted",
+  "contract": true,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title, but the description matches your work"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-28"
+ },
+ {
+  "id": "1a0c22fcb8edd128",
+  "title": "Work From Home - Virtual Client Concierge",
+  "company": "AOGarcia",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/300127987079862992?p=1&pos=19&rgn=55126&cid=22697&ckey=communications+remote&jobAge=81&brelb=10&scr=413.856&bscr=413.856&aq=-7126634265511605766&elckey=7240230766337278382",
+  "posted": "2026-12-25",
+  "salary": "No salary mentioned",
+  "match": 38,
+  "section": "near",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-28"
+ },
+ {
   "id": "2dc6a91375e98ca6",
   "title": "Senior Retail Media Activation Strategist | Remote or Hybrid",
   "company": "America Digitalia",
