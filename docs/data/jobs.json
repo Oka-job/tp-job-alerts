@@ -1,5 +1,79 @@
 [
  {
+  "id": "b37b47179e06eddc",
+  "title": "Campaign Manager",
+  "company": "Mark43",
+  "location": "Myrtle Point, OR",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/8508974607113847014?p=1&pos=14&rgn=55126&cid=22697&ckey=campaign+manager+remote&jobAge=80&brelb=10&scr=506.0364&bscr=506.0364&aq=-4426932855147286385&elckey=4871447039093993404",
+  "posted": "2026-12-26",
+  "salary": "88-132 LPA",
+  "match": 61,
+  "section": "salary",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-29"
+ },
+ {
+  "id": "0fd626096de1d599",
+  "title": "Program Manager, Analyst - Ecommerce Product",
+  "company": "Artemis Connection",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-2503471104083188790?p=1&pos=16&rgn=55126&cid=22697&ckey=account+manager+ecommerce+remote&jobAge=128&brelb=10&scr=421.67178&bscr=421.67178&aq=-7087453390744071544&elckey=-5124592187983084272",
+  "posted": "2026-12-24",
+  "salary": "No salary mentioned",
+  "match": 52,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-29"
+ },
+ {
+  "id": "9170e907124d9a82",
+  "title": "Sr. Media Manager",
+  "company": "Envision Horizons",
+  "location": "United States",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jooble.org/away/-6040897899724789187?p=1&pos=17&rgn=55126&cid=22697&ckey=retail+media+remote&jobAge=128&brelb=10&scr=1569.4391&bscr=1569.4391&aq=652192574727739133&elckey=-299686450044715747",
+  "posted": "2026-12-24",
+  "salary": "No salary mentioned",
+  "match": 50,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [
+   {
+    "level": "info",
+    "text": "unusual title and very little text: open the link to check what the job really involves"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Jooble",
+  "sent_on": "2026-12-29"
+ },
+ {
   "id": "45c856ee29a11e33",
   "title": "Operations & Delivery Manager",
   "company": "Jobgether",
